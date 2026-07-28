@@ -42,16 +42,23 @@
 // Elements
 // ============================
 
+// ============================
+// ELEMENTS
+// ============================
+
 const openMenu = document.querySelector(".open-menu");
 const closeMenu = document.querySelector(".close-menu");
 const mobileMenu = document.querySelector(".mobile-ul");
 const overlay = document.querySelector(".overlay");
 
+const desktopButtons = document.querySelectorAll(".nav .dropbtn");
+const mobileButtons = document.querySelectorAll(".mobile-dropbtn");
+
 // ============================
-// Open Mobile Menu
+// OPEN MOBILE MENU
 // ============================
 
-if (openMenu) {
+if (openMenu && mobileMenu && overlay && closeMenu) {
   openMenu.addEventListener("click", () => {
     mobileMenu.classList.add("active");
     overlay.classList.add("active");
@@ -63,17 +70,26 @@ if (openMenu) {
 }
 
 // ============================
-// Close Mobile Menu
+// CLOSE MOBILE MENU
 // ============================
 
 function closeNavigation() {
-  mobileMenu.classList.remove("active");
-  overlay.classList.remove("active");
+  if (mobileMenu) {
+    mobileMenu.classList.remove("active");
+  }
 
-  closeMenu.classList.remove("active");
-  closeMenu.classList.add("hidden");
+  if (overlay) {
+    overlay.classList.remove("active");
+  }
 
-  openMenu.style.display = "block";
+  if (closeMenu) {
+    closeMenu.classList.remove("active");
+    closeMenu.classList.add("hidden");
+  }
+
+  if (openMenu) {
+    openMenu.style.display = "block";
+  }
 }
 
 if (closeMenu) {
@@ -85,32 +101,39 @@ if (overlay) {
 }
 
 // ============================
-// Desktop Dropdown
+// DESKTOP DROPDOWN
 // ============================
-
-const desktopButtons = document.querySelectorAll(".nav .dropbtn");
 
 desktopButtons.forEach((button) => {
   button.addEventListener("click", (e) => {
     e.preventDefault();
 
-    const dropdown = button.nextElementSibling;
+    const parent = button.closest(".nav-link");
+    const dropdown = parent.querySelector(".dropdown-list");
 
-    document.querySelectorAll(".nav .dropdown-list").forEach((menu) => {
-      if (menu !== dropdown) {
-        menu.classList.remove("show");
+    // Close other dropdowns
+    document.querySelectorAll(".nav-link").forEach((item) => {
+      if (item !== parent) {
+        item.classList.remove("link-open");
+
+        const menu = item.querySelector(".dropdown-list");
+        if (menu) {
+          menu.classList.remove("show");
+        }
       }
     });
 
-    dropdown.classList.toggle("show");
+    parent.classList.toggle("link-open");
+
+    if (dropdown) {
+      dropdown.classList.toggle("show");
+    }
   });
 });
 
 // ============================
-// Mobile Dropdown
+// MOBILE DROPDOWN
 // ============================
-
-const mobileButtons = document.querySelectorAll(".mobile-dropbtn");
 
 mobileButtons.forEach((button) => {
   button.addEventListener("click", (e) => {
@@ -118,35 +141,70 @@ mobileButtons.forEach((button) => {
 
     const dropdown = button.nextElementSibling;
 
-    document
-      .querySelectorAll(".mobile-dropdown-content")
-      .forEach((menu) => {
-        if (menu !== dropdown) {
-          menu.classList.remove("show");
-        }
-      });
+    document.querySelectorAll(".mobile-dropdown-content").forEach((menu) => {
+      if (menu !== dropdown) {
+        menu.classList.remove("show");
+      }
+    });
 
-    dropdown.classList.toggle("show");
+    if (dropdown) {
+      dropdown.classList.toggle("show");
+    }
   });
 });
 
 // ============================
-// Close Dropdown Outside Click
+// OUTSIDE CLICK
 // ============================
 
 document.addEventListener("click", (e) => {
+
   if (!e.target.closest(".dropdown")) {
+
     document.querySelectorAll(".dropdown-list").forEach((menu) => {
       menu.classList.remove("show");
     });
+
+    document.querySelectorAll(".nav-link").forEach((item) => {
+      item.classList.remove("link-open");
+    });
+
   }
+
 });
 
 // ============================
-// Window Resize
+// ESC KEY
+// ============================
+
+document.addEventListener("keydown", (e) => {
+
+  if (e.key === "Escape") {
+
+    closeNavigation();
+
+    document.querySelectorAll(".dropdown-list").forEach((menu) => {
+      menu.classList.remove("show");
+    });
+
+    document.querySelectorAll(".nav-link").forEach((item) => {
+      item.classList.remove("link-open");
+    });
+
+  }
+
+});
+
+// ============================
+// WINDOW RESIZE
 // ============================
 
 window.addEventListener("resize", () => {
+
+  if (!mobileMenu || !overlay || !openMenu || !closeMenu) {
+    return;
+  }
+
   if (window.innerWidth > 768) {
     mobileMenu.classList.remove("active");
     overlay.classList.remove("active");
@@ -158,4 +216,11 @@ window.addEventListener("resize", () => {
   } else {
     openMenu.style.display = "block";
   }
+
 });
+
+// ============================
+// INITIAL STATE
+// ============================
+
+closeNavigation();
