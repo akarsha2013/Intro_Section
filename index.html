@@ -1,440 +1,164 @@
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Intro section with dropdown navigation</title>
-
-  
-  <link rel="stylesheet" href="styles.css" class="css">
-</head>
-
-<body>
-  <main>
-    <div class="nav">
-      <div class="start">
-        <img class="logo" src="./images/logo.svg" alt="">
-        <ul>
-          <li class="dropdown">
-            <a href="#" class="dropbtn">Features <span><img class="down" src="./images/icon-arrow-down.svg" alt=""><img class="hidden up" src="./images/icon-arrow-up.svg" alt=""></span></a>
-            <div class="dropdown-content">
-              <a href="#"><span><img src="./images/icon-todo.svg" alt=""></span>Todo List</a>
-              <a href="#"><span><img src="./images/icon-calendar.svg" alt=""></span>Calendar</a>
-              <a href="#"><span><img src="./images/icon-reminders.svg" alt=""></span>Reminders</a>
-              <a href="#"><span><img src="./images/icon-planning.svg" alt=""></span>Planning</a>
-            </div>
-          </li>
-          <li class="dropdown">
-            <a href="#" class="dropbtn">Company <span><img class="down" src="./images/icon-arrow-down.svg" alt=""><img class="hidden up" src="./images/icon-arrow-up.svg" alt=""></span></a>
-            <div class="dropdown-content">
-              <a href="#">History</a>
-              <a href="#">Our Team</a>
-              <a href="#">Blog</a>
-            </div>
-          </li>
-          <li>Careers</li>
-          <li>About</li>
-        </ul>
-      </div>
-
-      <div class="end">
-        <a href="#">Login</a>
-        <button class="reg">Register</button>
-      </div>      
-    </div>
-
-   <div class="mobile-nav" id="mobile-nav">
-      <img class="logo" src="./images/logo.svg" alt="">
-      <a href="#" id="openbar"><img src="./images/icon-menu.svg" alt="" ></a>
-      <a href="#" id="close" class="hidden"><img src="./images/icon-close-menu.svg" alt="" ></a>
-      <ul class="mobile-ul" id="mobile-ul">
-        <li class="mobile-dropdown" id="features">
-          <a href="#" class="mobile-dropbtn">Features <span><img class="down" src="./images/icon-arrow-down.svg" alt=""><img class="hidden up" src="./images/icon-arrow-up.svg" alt=""></span></a>
-          <div class="mobile-dropdown-content" id="features-content">
-            <a href="#"><span><img src="./images/icon-todo.svg" alt=""></span>Todo List</a>
-            <a href="#"><span><img src="./images/icon-calendar.svg" alt=""></span>Calendar</a>
-            <a href="#"><span><img src="./images/icon-reminders.svg" alt=""></span>Reminders</a>
-            <a href="#"><span><img src="./images/icon-planning.svg" alt=""></span>Planning</a>
-          </div>
-        </li>
-        <li class="mobile-dropdown" id="company">
-          <a href="#" class="mobile-dropbtn">Company <span><img class="down" src="./images/icon-arrow-down.svg" alt=""><img class="hidden up" src="./images/icon-arrow-up.svg" alt=""></span></a>
-          <div class="mobile-dropdown-content" id="company-content">
-            <a href="#">History</a>
-            <a href="#">Our Team</a>
-            <a href="#">Blog</a>
-          </div>
-        </li>
-        <li>Careers</li>
-        <li>About</li>    
-        <li><a href="#" id="login">Login</a></li>
-        <li><button class="reg">Register</button></li>    
-      </ul>
-    </div>
-
-    <div class="container">
-      <div class="left-part">
-        <h1>Make remote work</h1>
-        <p>Get your team in sync, no matter your location. Streamline processes, 
-          create team rituals, and watch productivity soar.</p>
-          <button id="more">Learn more</button>
-        <div class="icon">
-          <img src="./images/client-databiz.svg" alt="">
-          <img src="./images/client-audiophile.svg" alt="">
-          <img src="./images/client-meet.svg" alt="">
-          <img src="./images/client-maker.svg" alt="">
-        </div>
-      </div>
-  
-      <div class="right-part">
-        <picture>
-          <source srcset="./images/image-hero-desktop.png" media="(min-width: 720px)">
-          <img src="./images/image-hero-mobile.png" alt="">
-        </picture>
-      </div>
-    </div>
-
-  </main>
-
-  <footer>
-    <div class="attribution">
-      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-      Coded by <a href="#">John A</a>.
-    </div>
-  </footer>
-  <script src="./script.js"></script>
-</body>
-</html> -->
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-
-  <title>Frontend Mentor | Intro section with dropdown navigation</title>
-
   <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | Intro Section With Dropdown Navigation</title>
 </head>
-
 <body>
-
-<header>
-
-  <nav class="nav">
-
-    <div class="start">
-
-      <img
-        class="logo"
-        src="./assets/images/logo.svg"
-        alt="snap's logo"
-      >
-
-      <ul>
-
-        <li class="dropdown nav-link">
-
-          <button class="dropbtn">
-            Features
-            <span>
-              <img class="down" src="./assets/images/icon-arrow-down.svg" alt="">
-              <img class="hidden up" src="./assets/images/icon-arrow-up.svg" alt="">
-            </span>
-          </button>
-
-          <div class="dropdown-content dropdown-list">
-
-            <div class="dropdown-link">
-              <a href="#" aria-label="todo-list">
-                <span>
+  <main>
+    <div id="header-desktop">
+      <div id="menu-section">
+        <img src="./assets/images/logo.svg" alt="">
+        <ul id="menu-desktop">
+          <li>
+            <div class="hover" id="menu-title1">
+              <h1>Features</h1>
+              <img src="./assets/images/icon-arrow-down.svg" alt="">
+            </div>                  
+            <div>
+              <ul class="drop" id="dropdown-1">
+                <li class="hover">
                   <img src="./assets/images/icon-todo.svg" alt="">
-                </span>
-                Todo List
-              </a>
-            </div>
-
-            <div class="dropdown-link">
-              <a href="#">
-                <span>
+                  <p>Todo List</p>
+                </li>
+                <li class="hover">
                   <img src="./assets/images/icon-calendar.svg" alt="">
-                </span>
-                Calendar
-              </a>
-            </div>
-
-            <div class="dropdown-link">
-              <a href="#">
-                <span>
+                  <p>Calendar</p>
+                </li>
+                <li class="hover">
                   <img src="./assets/images/icon-reminders.svg" alt="">
-                </span>
-                Reminders
-              </a>
-            </div>
-
-            <div class="dropdown-link">
-              <a href="#">
-                <span>
+                  <p>Reminders</p>
+                </li>
+                <li class="hover">
                   <img src="./assets/images/icon-planning.svg" alt="">
-                </span>
-                Planning
-              </a>
+                  <p>Planning</p>
+                </li>
+              </ul>
             </div>
-
-          </div>
-
-        </li>
-
-        <li class="dropdown nav-link">
-
-          <button class="dropbtn">
-            Company
-            <span>
-              <img class="down" src="./assets/images/icon-arrow-down.svg" alt="">
-              <img class="hidden up" src="./assets/images/icon-arrow-up.svg" alt="">
-            </span>
-          </button>
-
-          <div class="dropdown-content dropdown-list">
-
-            <div class="dropdown-link">
-              <a href="#">History</a>
+          </li>
+          <li>
+            <div class="hover" id="menu-title2">
+              Company
+              <img src="./assets/images/icon-arrow-down.svg" alt="">
             </div>
-
-            <div class="dropdown-link">
-              <a href="#">Our Team</a>
-            </div>
-
-            <div class="dropdown-link">
-              <a href="#">Blog</a>
-            </div>
-
-          </div>
-
-        </li>
-
-        <li class="nav-link">
-          <a href="#">Careers</a>
-        </li>
-
-        <li class="nav-link">
-          <a href="#">About</a>
-        </li>
-
-      </ul>
-
-    </div>
-
-    <div class="end registration">
-
-      <button class="login-btn">
-        Login
-      </button>
-
-      <button class="reg register-btn">
-        Register
-      </button>
-
-    </div>
-
-    <!-- Mobile Menu -->
-
-    <img
-      src="./assets/images/icon-menu.svg"
-      alt="Open Menu"
-      class="open-menu"
-      id="openbar"
-    >
-
-    <img
-      src="./assets/images/icon-close-menu.svg"
-      alt="Close Menu"
-      class="close-menu hidden"
-      id="close"
-    >
-
-    <div class="overlay"></div>
-
-  </nav>
-
-</header>
-
-<main>
-
-  <!-- Mobile Navigation -->
-
-  <div class="mobile-nav" id="mobile-nav">
-
-    <ul class="mobile-ul nav-links" id="mobile-ul">
-
-      <li class="mobile-dropdown nav-link" id="features">
-
-        <button class="mobile-dropbtn dropbtn">
-          Features
-          <span>
-            <img class="down" src="./assets/images/icon-arrow-down.svg" alt="">
-            <img class="hidden up" src="./assets/images/icon-arrow-up.svg" alt="">
-          </span>
-        </button>
-
-        <div class="mobile-dropdown-content dropdown-list" id="features-content">
-
-          <div class="dropdown-link">
-            <a href="#" aria-label="todo-list">
-              <span><img src="./assets/images/icon-todo.svg" alt=""></span>
-              Todo List
-            </a>
-          </div>
-
-          <div class="dropdown-link">
-            <a href="#">
-              <span><img src="./assets/images/icon-calendar.svg" alt=""></span>
-              Calendar
-            </a>
-          </div>
-
-          <div class="dropdown-link">
-            <a href="#">
-              <span><img src="./assets/images/icon-reminders.svg" alt=""></span>
-              Reminders
-            </a>
-          </div>
-
-          <div class="dropdown-link">
-            <a href="#">
-              <span><img src="./assets/images/icon-planning.svg" alt=""></span>
-              Planning
-            </a>
-          </div>
-
-        </div>
-
-      </li>
-
-      <li class="mobile-dropdown nav-link" id="company">
-
-        <button class="mobile-dropbtn dropbtn">
-          Company
-          <span>
-            <img class="down" src="./assets/images/icon-arrow-down.svg" alt="">
-            <img class="hidden up" src="./assets/images/icon-arrow-up.svg" alt="">
-          </span>
-        </button>
-
-        <div class="mobile-dropdown-content dropdown-list" id="company-content">
-
-          <div class="dropdown-link">
-            <a href="#">History</a>
-          </div>
-
-          <div class="dropdown-link">
-            <a href="#">Our Team</a>
-          </div>
-
-          <div class="dropdown-link">
-            <a href="#">Blog</a>
-          </div>
-
-        </div>
-
-      </li>
-
-      <li class="nav-link">
-        <a href="#">Careers</a>
-      </li>
-
-      <li class="nav-link">
-        <a href="#">About</a>
-      </li>
-
-      <li class="registration">
-        <button class="login-btn">Login</button>
-      </li>
-
-      <li class="registration">
-        <button class="reg register-btn">Register</button>
-      </li>
-
-    </ul>
-
-  </div>
-
-  <!-- Hero Section -->
-
-  <section class="container">
-
-    <div class="left-part text-content">
-
-      <h1>Make remote work</h1>
-
-      <p>
-        Get your team in sync, no matter your location.
-        Streamline processes, create team rituals,
-        and watch productivity soar.
-      </p>
-
-      <button id="more" class="learn-btn">
-        Learn more
-      </button>
-
-      <div class="icon clients">
-
-        <img src="./assets/images/client-databiz.svg" alt="Databiz">
-
-        <img src="./assets/images/client-audiophile.svg" alt="Audiophile">
-
-        <img src="./assets/images/client-meet.svg" alt="Meet">
-
-        <img src="./assets/images/client-maker.svg" alt="Maker">
-
+            <div>
+              <ul class="drop" id="dropdown-2">
+                <li class="hover">
+                  <p>History</p>
+                </li>
+                <li class="hover">
+                  <p>Our Team</p>
+                </li>
+                <li class="hover">
+                  <p>Blog</p>
+                </li>
+              </ul>
+            </div>           
+          </li>
+          <li class="hover">Careers</li>
+          <li class="hover">About</li>
+        </ul>
       </div>
-
+      <div id="header-login">
+        <p class="p-login hover">Login</p>
+        <button class="register-button">Register</button>
+      </div>
     </div>
-
-    <div class="right-part">
-
-      <picture>
-
-        <source
-          media="(min-width:720px)"
-          srcset="./assets/images/image-hero-desktop.png"
-        >
-
-        <img
-          src="./assets/images/image-hero-mobile.png"
-          alt="Hero Image"
-        >
-
-      </picture>
-
+    <div id="header-mobile">
+      <img src="./assets/images/logo.svg" alt="">
+      <img id="open-menu-mobile-img" src="./assets/images/icon-menu.svg" alt="">
+      <div id="menu-mobile">
+        <img id="close-menu-icon" src="./assets/images/icon-close-menu.svg" alt="">
+        <ul>
+          <li>
+            <div class="hover p" id="menu-title1-mobile">
+              Features
+              <img src="./assets/images/icon-arrow-down.svg" alt="">
+            </div>   
+            <div id="menu-drop-mobile1">
+              <ul class="drop" id="dropdown-1-mobile">
+                <li class="hover">
+                  <img src="./assets/images/icon-todo.svg" alt="">
+                  <p>Todo List</p>
+                </li>
+                <li class="hover">
+                  <img src="./assets/images/icon-calendar.svg" alt="">
+                  <p>Calendar</p>
+                </li>
+                <li class="hover">
+                  <img src="./assets/images/icon-reminders.svg" alt="">
+                  <p>Reminders</p>
+                </li>
+                <li class="hover">
+                  <img src="./assets/images/icon-planning.svg" alt="">
+                  <p>Planning</p>
+                </li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="hover p" id="menu-title2-mobile">
+              Company
+              <img src="./assets/images/icon-arrow-down.svg" alt="">
+            </div>
+            <div id="menu-drop-mobile2">
+              <div id="menu-2">
+                <ul class="drop" id="dropdown-2-mobile">
+                  <li class="hover">
+                    <p>History</p>
+                  </li>
+                  <li class="hover">
+                    <p>Our Team</p>
+                  </li>
+                  <li class="hover">
+                    <p>Blog</p>
+                  </li>
+                </ul>
+              </div>   
+            </div>
+          </li>
+          <li class="hover p">
+            <p>Careers</p>
+          </li>
+          <li class="hover p">
+            <p>About</p>
+          </li>
+        </ul>
+        <div id="header-mobile-login">
+          <p class="p-login hover">Login</p>
+          <button class="register-button">Register</button>
+        </div>
+      </div>
     </div>
-
-  </section>
-
-</main>
-
-<footer>
-
-  <div class="attribution">
-    Challenge by
-    <a href="https://crio.do" target="_blank">
-      Crio.Do
-    </a>.
-    Coded by
-    <a href="https://github.com/akarsha2013" target="_blank">
-      Akarsha B V
-    </a>.
-  </div>
-
-</footer>
-
-<script src="./script.js"></script>
-
+    <div id="main-container">
+      <div id="info">
+        <p id="main-title">Make remote work</p>
+        <p id="description">
+          Get your team in sync, no matter your location. Streamline processes, 
+          create team rituals, and watch productivity soar.
+        </p>
+        <button id="learn-more-btn">Learn more</button>
+        <div id="brands">
+          <img class="databiz" src="./assets/images/client-databiz.svg" alt="">
+          <img class="audiophile" src="./assets/images/client-audiophile.svg" alt="">
+          <img class="meet" src="./assets/images/client-meet.svg" alt="">
+          <img class="maker" src="./assets/images/client-maker.svg" alt="">
+        </div>
+      </div>
+      <div id="illustration-div"></div>
+    </div>
+  </main>
+  <footer>
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="https://github.com/akarsha2013">Akarsha B V</a>.
+  </footer>
+  <div id="dark-bg-div"></div>
+  <script src="script.js"></script>
 </body>
 </html>
