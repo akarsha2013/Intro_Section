@@ -1,361 +1,411 @@
+/* ==========================
+   RESET
+========================== */
+
 *{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Epilogue', sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 body{
-    background-color: hsl(0, 0%, 98%);
-    font-size: 1.125rem;
+    font-family:'Epilogue',sans-serif;
+    background:hsl(0,0%,98%);
+    color:hsl(0,0%,8%);
 }
 
-#menu-section{
-    display: inherit;
+img{
+    max-width:100%;
+    display:block;
 }
 
-.hover:hover{
-    color: hsl(0, 0%, 8%);
+ul{
+    list-style:none;
 }
 
-#menu-section > img{
-    margin-right: 2rem;
-}
-
-h1{
-    margin-right: .2rem;
-    font-size: .9rem;
-    text-align: center;
-    font-weight: 500;
-    cursor: pointer;
-}
-
-.p-login{
-    font-size: .9rem;
-    font-weight: 500;
-    cursor: pointer;
-    color: hsl(0, 0%, 41%);
-}
-
-h1:hover, .p-login:hover, .hover > p:hover{
-    color: hsl(0, 0%, 8%);
+a{
+    text-decoration:none;
+    color:hsl(0,0%,41%);
 }
 
 button{
-    background-color: transparent;
-    width: 100px;
-    height: 40px;
-    border: solid 2px hsl(0, 0%, 41%);
-    color: hsl(0, 0%, 41%);
-    font-size: .9rem;
-    font-weight: 500;
-    border-radius: 12px;
-    cursor: pointer;
+    background:none;
+    border:none;
+    cursor:pointer;
+    font-family:inherit;
 }
 
-.register-button:hover{
-    background-color: hsl(0, 0%, 41%);
-    color: hsl(0, 0%, 98%);
+/* ==========================
+   HEADER
+========================== */
+
+header{
+    width:100%;
+    padding:25px 40px;
 }
 
-#learn-more-btn:hover{
-    background-color: hsl(0, 0%, 98%);
-    color: hsl(0, 0%, 8%);
-    font-weight: 700;
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 }
 
-#info{
-    display: flex;
-    flex-direction: column;
+.start{
+    display:flex;
+    align-items:center;
+    gap:60px;
 }
 
-#main-title{
-    font-weight: 700;
+.start ul{
+    display:flex;
+    align-items:center;
+    gap:35px;
 }
 
-#description{
-    width: 350px;
-    color: hsl(0, 0%, 41%);
-    line-height: 1.4rem;
-    margin-bottom: 2.5rem;
+.logo{
+    width:84px;
 }
 
-#learn-more-btn{
-    color: hsl(0, 0%, 98%);
-    background-color: hsl(0, 0%, 8%);
-    border-color: hsl(0, 0%, 8%);
-    width: 120px;
-    font-size: .8rem;
-    margin-bottom: 2.5rem;
+.nav-link{
+    position:relative;
 }
 
-#brands{
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    margin-top: auto;
+.nav-link>a,
+.dropbtn{
+    color:hsl(0,0%,41%);
+    font-size:15px;
+    display:flex;
+    align-items:center;
+    gap:8px;
 }
 
-#brands > img{
-    margin-right: 1rem;
-    cursor: pointer;
+.nav-link>a:hover,
+.dropbtn:hover{
+    color:black;
 }
 
-.databiz{
-    width: 75px;
+/* ==========================
+   DROPDOWN
+========================== */
+
+.dropdown-list{
+    position:absolute;
+    top:45px;
+    left:0;
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    min-width:170px;
+    display:none;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
 }
 
-.audiophile{
-    width: 50px;
+.dropdown-list.show{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
 }
 
-.meet{
-    width: 65px;
+.dropdown-list a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:hsl(0,0%,41%);
+    font-size:14px;
 }
 
-.maker{
-    width: 70px;
+.dropdown-list a:hover{
+    color:black;
 }
 
-.drop > li{
-    list-style: none;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    margin-bottom: 1rem;
+/* ==========================
+   LOGIN
+========================== */
+
+.registration{
+    display:flex;
+    align-items:center;
+    gap:18px;
 }
 
-.drop > li > img{
-    width: 13px;
-    margin-right: .5rem;
+.login-btn{
+    color:hsl(0,0%,41%);
+    font-size:15px;
 }
 
-.drop > li > p{
-    font-size: .8rem;
+.register-btn{
+    border:2px solid hsl(0,0%,41%);
+    padding:12px 22px;
+    border-radius:14px;
+    color:hsl(0,0%,41%);
 }
 
-#dropdown-1{
-    display: none;
-    position: fixed;
-    top: 4rem;
-    left: 5rem;
+.register-btn:hover{
+    color:black;
+    border-color:black;
 }
 
-#dropdown-2{
-    display: none;
-    position: fixed;
-    top: 4rem;
-    left: 14.5rem;
+/* ==========================
+   MOBILE ICONS
+========================== */
+
+.open-menu,
+.close-menu{
+    display:none;
+    cursor:pointer;
 }
 
-#dropdown-1-mobile, #dropdown-2-mobile{
-    display: none;
+.hidden{
+    display:none;
 }
 
-@media(min-width: 700px){
-    #header-mobile{
-        display: none;
-    }
+/* ==========================
+   MOBILE MENU
+========================== */
 
-    #header-desktop{
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        color:  hsl(0, 0%, 41%);
-        padding: 1rem;
-    }
-
-    #menu-desktop{
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        list-style: none;
-    }
-    
-    #menu-desktop > li{
-        margin-right: 1.5rem;
-        font-size: .9rem;
-        cursor: pointer;
-    }
-    
-    #header-login{
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-    }
-
-    #menu-title1{
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-    }
-
-    .p-login{
-        margin-right: 1rem;
-    }
-
-    #main-container{
-        width: 780px;
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        margin: 2rem auto 2rem auto;
-    }
-
-    #info{
-        width: 50%;
-    }
-    
-    #main-title{
-        font-size: 3rem;
-        width: 320px;
-        line-height: 3rem;
-        margin: 5.5rem 0 2.5rem 0;
-    }
-
-    #description{
-        font-size: .85rem;
-    }
-    
-    .drop{
-        background-color: white;
-        padding: 1rem 1.2rem 0 1.2rem;
-        border-radius: 9px;
-        box-shadow: 5px 5px 20px hsl(0, 0%, 41%);
-    }
-
-    #illustration-div{
-        height: 500px;
-        width: 50%;
-        background-image: url(./assets/images/image-hero-desktop.png);
-        background-size: 100%;
-    }
+.mobile-ul{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:260px;
+    height:100vh;
+    background:#fff;
+    padding:90px 25px;
+    transition:.3s;
+    z-index:100;
 }
 
-@media(max-width: 700px){
-    #header-desktop{
-        display: none;
-    }
-
-    #header-mobile{
-        width: 350px;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        padding: 1rem 0 1rem 0;
-        margin: 0 auto 0 auto;
-    }
-
-    #open-menu-mobile-img{
-        cursor: pointer;
-    }
-
-    #menu-mobile{
-        display: flex;
-        flex-direction: column;
-        padding: 1.5rem;
-        min-height: 100vh;
-        width: 300px;
-        background-color: white;
-        position: fixed;
-        top: 0;
-        z-index: 1;
-        right: -300px;
-        transition: 200ms;
-        height: 150px;
-    }
-
-    #close-menu-icon{
-        cursor: pointer;
-        margin: 0 0 2rem auto;
-    }
-
-    #menu-mobile > ul> li{
-        cursor: pointer;
-        color: hsl(0, 0%, 41%);
-        margin-bottom: 1rem;
-        list-style: none;
-    }
-
-    .p{
-        font-size: .9rem;
-    }
-
-    .hover:hover{
-        color: hsl(0, 0%, 8%);   
-    }
-
-    .drop{
-        margin: 1rem 0 1rem 1rem;
-    }
-
-    #header-mobile-login{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-    }
-
-    #header-mobile-login > button{
-        width: 100%;
-        margin-top: 1rem;
-    }
-
-    #main-container{
-        width: 350px;
-        display: flex;
-        flex-direction: column-reverse;
-        justify-content: center;
-        margin: 0 auto 2rem auto;
-    }
-
-    #info{
-        justify-content: center;
-        align-items: center;
-        width: 350px;
-    }
-    
-    #main-title{
-        text-align: center;
-        font-weight: 700;
-        font-size: 2.2rem;
-        margin-bottom: 1.5rem;
-    }
-
-    #dark-bg-div{
-        position: fixed;
-        top: 0;
-        left: 0;
-        z-index: 0;
-        background-color: rgba(0,0,0,0.5);
-        width: 100%;
-        height: 100%;
-        display: none;
-    }
-
-    #description{
-        font-size: .98rem;
-        text-align: center;
-    }
-
-    #illustration-div{
-        height: 263px;
-        background-image: url(./assets/images/image-hero-mobile.png);
-        background-repeat: no-repeat;
-        background-size: 100%;
-        margin-bottom: 1.5rem;
-    }
+.mobile-ul.active{
+    right:0;
 }
 
-footer{
-    color: hsl(0, 0%, 8%);;
-    font-size: 11px;
-    text-align: center;
+.mobile-dropdown{
+    margin-bottom:20px;
 }
 
-footer a{
-    color: hsl(0, 0%, 41%);
+.mobile-dropbtn{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:hsl(0,0%,41%);
 }
+
+.mobile-dropdown-content{
+    display:none;
+    padding-left:20px;
+    margin-top:15px;
+}
+
+.mobile-dropdown-content.show{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.mobile-registration{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:40px;
+}
+
+.mobile-registration .register-btn{
+    width:100%;
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.5);
+    display:none;
+}
+
+.overlay.active{
+    display:block;
+}
+
+
+
+/* ==========================
+   MAIN SECTION
+========================== */
+
+.container{
+    max-width:1200px;
+    margin:40px auto;
+    padding:0 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:70px;
+}
+
+.left-part{
+    flex:1;
+}
+
+.text-content h1{
+    font-size:72px;
+    line-height:1;
+    margin-bottom:50px;
+    font-weight:700;
+}
+
+.text-content p{
+    max-width:430px;
+    color:hsl(0,0%,41%);
+    line-height:1.7;
+    margin-bottom:45px;
+    font-size:18px;
+}
+
+.learn-btn{
+    background:black;
+    color:white;
+    padding:16px 30px;
+    border-radius:14px;
+    border:2px solid black;
+    font-size:16px;
+    margin-bottom:90px;
+}
+
+.learn-btn:hover{
+    background:white;
+    color:black;
+}
+
+.right-part{
+    flex:1;
+}
+
+.right-part picture img{
+    width:100%;
+    max-width:480px;
+    margin-left:auto;
+}
+
+.clients{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.attribution{
+    text-align:center;
+    font-size:13px;
+    margin:40px 0;
+    color:hsl(0,0%,41%);
+}
+
+.attribution a{
+    color:hsl(0,0%,41%);
+}
+
+.attribution a:hover{
+    color:black;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width:768px){
+
+header{
+    padding:20px;
+}
+
+.start ul,
+.registration{
+    display:none;
+}
+
+.open-menu{
+    display:block;
+}
+
+.close-menu.active{
+    display:block;
+    position:fixed;
+    top:25px;
+    right:25px;
+    z-index:150;
+}
+
+.container{
+    flex-direction:column-reverse;
+    text-align:center;
+    gap:40px;
+    padding:0;
+    margin-top:20px;
+}
+
+.right-part{
+    width:100%;
+}
+
+.right-part picture img{
+    width:100%;
+    max-width:100%;
+}
+
+.left-part{
+    padding:0 20px;
+}
+
+.text-content h1{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.text-content p{
+    max-width:100%;
+    font-size:16px;
+    margin-bottom:30px;
+}
+
+.learn-btn{
+    margin-bottom:50px;
+}
+
+.clients{
+    justify-content:center;
+    gap:20px;
+}
+
+.clients img{
+    width:70px;
+}
+
+.mobile-ul ul{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.mobile-ul a{
+    color:hsl(0,0%,41%);
+}
+
+.mobile-ul a:hover{
+    color:black;
+}
+
+.mobile-registration .login-btn{
+    color:hsl(0,0%,41%);
+}
+
+.mobile-registration .register-btn{
+    border:2px solid hsl(0,0%,41%);
+    padding:12px;
+    border-radius:14px;
+}
+
+}
+
