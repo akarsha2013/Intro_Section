@@ -350,11 +350,11 @@ header{
     }
 
     .close-menu.active{
-        display:block;
-        position:fixed;
-        top:25px;
-        right:25px;
-        z-index:200;
+   display:block !important;
+    position:fixed;
+    top:25px;
+    right:25px;
+    z-index:2001;
     }
 
     .container{
