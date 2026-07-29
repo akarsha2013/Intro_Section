@@ -7,8 +7,8 @@ const closeMenu = document.querySelector(".close-menu");
 const mobileMenu = document.querySelector(".mobile-ul");
 const overlay = document.querySelector(".overlay");
 
-const desktopButtons = document.querySelectorAll(".dropbtn");
-const mobileButtons = document.querySelectorAll(".mobile-dropbtn");
+const desktopDropdowns = document.querySelectorAll(".nav-link.dropdown");
+const mobileDropdowns = document.querySelectorAll(".mobile-dropdown");
 
 // ==========================
 // MOBILE MENU
@@ -29,64 +29,48 @@ function closeNavigation() {
 
     closeMenu.classList.remove("active");
     closeMenu.classList.add("hidden");
+
     openMenu.classList.remove("hidden");
 }
 
-if (openMenu) {
-    openMenu.addEventListener("click", openNavigation);
-}
-
-if (closeMenu) {
-    closeMenu.addEventListener("click", closeNavigation);
-}
-
-if (overlay) {
-    overlay.addEventListener("click", closeNavigation);
-}
+openMenu.addEventListener("click", openNavigation);
+closeMenu.addEventListener("click", closeNavigation);
+overlay.addEventListener("click", closeNavigation);
 
 // ==========================
-// DESKTOP DROPDOWNS
+// DESKTOP DROPDOWN
 // ==========================
 
-desktopButtons.forEach((button) => {
+desktopDropdowns.forEach((item) => {
 
-    button.addEventListener("click", function (e) {
+    const button = item.querySelector(".dropbtn");
+    const menu = item.querySelector(".dropdown-list");
+    const arrow = button.querySelector("img");
+
+    button.addEventListener("click", (e) => {
 
         e.preventDefault();
 
-        const parent = this.closest(".nav-link");
-        const dropdown = parent.querySelector(".dropdown-list");
-        const arrow = this.querySelector("img");
+        const isOpen = item.classList.contains("link-open");
 
-        document.querySelectorAll(".nav-link").forEach((item) => {
+        desktopDropdowns.forEach((dropdown) => {
 
-            if (item !== parent) {
+            dropdown.classList.remove("link-open");
 
-                item.classList.remove("link-open");
+            const list = dropdown.querySelector(".dropdown-list");
+            list.classList.remove("show");
 
-                const menu = item.querySelector(".dropdown-list");
-
-                if (menu) {
-                    menu.classList.remove("show");
-                }
-
-                const img = item.querySelector(".dropbtn img");
-
-                if (img) {
-                    img.src = "./assets/images/icon-arrow-down.svg";
-                }
-
-            }
+            const img = dropdown.querySelector(".dropbtn img");
+            img.src = "./assets/images/icon-arrow-down.svg";
 
         });
 
-        parent.classList.toggle("link-open");
-        dropdown.classList.toggle("show");
+        if (!isOpen) {
 
-        if (dropdown.classList.contains("show")) {
+            item.classList.add("link-open");
+            menu.classList.add("show");
             arrow.src = "./assets/images/icon-arrow-up.svg";
-        } else {
-            arrow.src = "./assets/images/icon-arrow-down.svg";
+
         }
 
     });
@@ -94,24 +78,36 @@ desktopButtons.forEach((button) => {
 });
 
 // ==========================
-// MOBILE DROPDOWNS
+// MOBILE DROPDOWN
 // ==========================
 
-mobileButtons.forEach((button) => {
+mobileDropdowns.forEach((item) => {
 
-    button.addEventListener("click", function (e) {
+    const button = item.querySelector(".mobile-dropbtn");
+    const menu = item.querySelector(".mobile-dropdown-content");
+    const arrow = button.querySelector("img");
 
-        e.preventDefault();
+    button.addEventListener("click", () => {
 
-        const dropdown = this.nextElementSibling;
-        const arrow = this.querySelector("img");
+        const isOpen = menu.classList.contains("show");
 
-        dropdown.classList.toggle("show");
+        mobileDropdowns.forEach((dropdown) => {
 
-        if (dropdown.classList.contains("show")) {
+            dropdown
+                .querySelector(".mobile-dropdown-content")
+                .classList.remove("show");
+
+            dropdown
+                .querySelector(".mobile-dropbtn img")
+                .src = "./assets/images/icon-arrow-down.svg";
+
+        });
+
+        if (!isOpen) {
+
+            menu.classList.add("show");
             arrow.src = "./assets/images/icon-arrow-up.svg";
-        } else {
-            arrow.src = "./assets/images/icon-arrow-down.svg";
+
         }
 
     });
@@ -122,25 +118,21 @@ mobileButtons.forEach((button) => {
 // CLICK OUTSIDE
 // ==========================
 
-document.addEventListener("click", function (e) {
+document.addEventListener("click", (e) => {
 
     if (!e.target.closest(".dropdown")) {
 
-        document.querySelectorAll(".nav-link").forEach((item) => {
+        desktopDropdowns.forEach((dropdown) => {
 
-            item.classList.remove("link-open");
+            dropdown.classList.remove("link-open");
 
-            const menu = item.querySelector(".dropdown-list");
+            dropdown
+                .querySelector(".dropdown-list")
+                .classList.remove("show");
 
-            if (menu) {
-                menu.classList.remove("show");
-            }
-
-            const img = item.querySelector(".dropbtn img");
-
-            if (img) {
-                img.src = "./assets/images/icon-arrow-down.svg";
-            }
+            dropdown
+                .querySelector(".dropbtn img")
+                .src = "./assets/images/icon-arrow-down.svg";
 
         });
 
@@ -152,36 +144,36 @@ document.addEventListener("click", function (e) {
 // ESC KEY
 // ==========================
 
-document.addEventListener("keydown", function (e) {
+document.addEventListener("keydown", (e) => {
 
     if (e.key === "Escape") {
 
         closeNavigation();
 
-        document.querySelectorAll(".nav-link").forEach((item) => {
+        desktopDropdowns.forEach((dropdown) => {
 
-            item.classList.remove("link-open");
+            dropdown.classList.remove("link-open");
 
-            const menu = item.querySelector(".dropdown-list");
+            dropdown
+                .querySelector(".dropdown-list")
+                .classList.remove("show");
 
-            if (menu) {
-                menu.classList.remove("show");
-            }
-
-            const img = item.querySelector(".dropbtn img");
-
-            if (img) {
-                img.src = "./assets/images/icon-arrow-down.svg";
-            }
+            dropdown
+                .querySelector(".dropbtn img")
+                .src = "./assets/images/icon-arrow-down.svg";
 
         });
 
-        document.querySelectorAll(".mobile-dropdown-content").forEach((menu) => {
-            menu.classList.remove("show");
-        });
+        mobileDropdowns.forEach((dropdown) => {
 
-        document.querySelectorAll(".mobile-dropbtn img").forEach((img) => {
-            img.src = "./assets/images/icon-arrow-down.svg";
+            dropdown
+                .querySelector(".mobile-dropdown-content")
+                .classList.remove("show");
+
+            dropdown
+                .querySelector(".mobile-dropbtn img")
+                .src = "./assets/images/icon-arrow-down.svg";
+
         });
 
     }

@@ -17,106 +17,149 @@
 
 <body>
 
-<header>
+    <header>
 
-    <nav class="nav">
+        <nav class="nav">
 
-        <div class="start">
+            <div class="start">
+
+                <img
+                    class="logo"
+                    src="./assets/images/logo.svg"
+                    alt="snap's logo">
+
+                <ul>
+
+                    <!-- FEATURES -->
+
+                    <li class="nav-link dropdown">
+
+                        <button class="dropbtn">
+
+                            Features
+
+                            <img
+                                src="./assets/images/icon-arrow-down.svg"
+                                alt="arrow">
+
+                        </button>
+
+                        <div class="dropdown-list dropdown-link">
+
+                            <a href="#" aria-label="todo-list">
+
+                                <img
+                                    src="./assets/images/icon-todo.svg"
+                                    alt="">
+
+                                Todo List
+
+                            </a>
+
+                            <a href="#" aria-label="calendar">
+
+                                <img
+                                    src="./assets/images/icon-calendar.svg"
+                                    alt="">
+
+                                Calendar
+
+                            </a>
+
+                            <a href="#" aria-label="reminders">
+
+                                <img
+                                    src="./assets/images/icon-reminders.svg"
+                                    alt="">
+
+                                Reminders
+
+                            </a>
+
+                            <a href="#" aria-label="planning">
+
+                                <img
+                                    src="./assets/images/icon-planning.svg"
+                                    alt="">
+
+                                Planning
+
+                            </a>
+
+                        </div>
+
+                    </li>
+
+                    <!-- COMPANY -->
+
+                    <li class="nav-link dropdown">
+
+                        <button class="dropbtn">
+
+                            Company
+
+                            <img
+                                src="./assets/images/icon-arrow-down.svg"
+                                alt="arrow">
+
+                        </button>
+
+                        <div class="dropdown-list dropdown-link">
+
+                            <a href="#" aria-label="history">
+                                History
+                            </a>
+
+                            <a href="#" aria-label="our-team">
+                                Our Team
+                            </a>
+
+                            <a href="#" aria-label="blog">
+                                Blog
+                            </a>
+
+                        </div>
+
+                    </li>
+
+                    <li class="nav-link">
+                        <a href="#">Careers</a>
+                    </li>
+
+                    <li class="nav-link">
+                        <a href="#">About</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="registration">
+
+                <button class="login-btn">
+                    Login
+                </button>
+
+                <button class="register-btn">
+                    Register
+                </button>
+
+            </div>
 
             <img
-                class="logo"
-                src="./assets/images/logo.svg"
-                alt="snap's logo">
+                class="open-menu"
+                src="./assets/images/icon-menu.svg"
+                alt="menu">
 
-            <ul>
+            <img
+                class="close-menu hidden"
+                src="./assets/images/icon-close-menu.svg"
+                alt="close menu">
 
-                <li class="dropdown nav-link">
+        </nav>
 
-                    <button class="dropbtn">
-                        Features
-                        <img src="./assets/images/icon-arrow-down.svg" alt="arrow">
-                    </button>
-
-                    <div class="dropdown-list dropdown-link">
-
-                        <a href="#" aria-label="Todo List">
-                            <img src="./assets/images/icon-todo.svg" alt="">
-                            Todo List
-                        </a>
-
-                        <a href="#" aria-label="Calendar">
-                            <img src="./assets/images/icon-calendar.svg" alt="">
-                            Calendar
-                        </a>
-
-                        <a href="#" aria-label="Reminders">
-                            <img src="./assets/images/icon-reminders.svg" alt="">
-                            Reminders
-                        </a>
-
-                        <a href="#" aria-label="Planning">
-                            <img src="./assets/images/icon-planning.svg" alt="">
-                            Planning
-                        </a>
-
-                    </div>
-
-                </li>
-
-                <li class="dropdown nav-link">
-
-                    <button class="dropbtn">
-                        Company
-                        <img src="./assets/images/icon-arrow-down.svg" alt="arrow">
-                    </button>
-
-                    <div class="dropdown-list dropdown-link">
-
-                        <a href="#" aria-label="History">History</a>
-                        <a href="#" aria-label="Our Team">Our Team</a>
-                        <a href="#" aria-label="Blog">Blog</a>
-
-                    </div>
-
-                </li>
-
-                <li class="nav-link">
-                    <a href="#">Careers</a>
-                </li>
-
-                <li class="nav-link">
-                    <a href="#">About</a>
-                </li>
-
-            </ul>
-
-        </div>
-
-        <div class="registration">
-
-            <button class="login-btn">Login</button>
-
-            <button class="register-btn">
-                Register
-            </button>
-
-        </div>
-
-        <img
-            class="open-menu"
-            src="./assets/images/icon-menu.svg"
-            alt="menu">
-
-        <img
-            class="close-menu hidden"
-            src="./assets/images/icon-close-menu.svg"
-            alt="close">
-
-    </nav>
-
-</header>
-
-<main>
+    </header>
+    <main>
 
     <section class="container">
 
@@ -171,7 +214,6 @@
     </section>
 
 </main>
-
 <!-- ==========================
      MOBILE MENU
 ========================== -->
@@ -183,30 +225,55 @@
         <li class="mobile-dropdown">
 
             <button class="mobile-dropbtn">
+
                 Features
-                <img src="./assets/images/icon-arrow-down.svg" alt="arrow">
+
+                <img
+                    src="./assets/images/icon-arrow-down.svg"
+                    alt="arrow">
+
             </button>
 
             <div class="mobile-dropdown-content">
 
-                <a href="#" aria-label="Todo List">
-                    <img src="./assets/images/icon-todo.svg" alt="">
+                <a href="#" aria-label="todo-list">
+
+                    <img
+                        src="./assets/images/icon-todo.svg"
+                        alt="">
+
                     Todo List
+
                 </a>
 
-                <a href="#" aria-label="Calendar">
-                    <img src="./assets/images/icon-calendar.svg" alt="">
+                <a href="#" aria-label="calendar">
+
+                    <img
+                        src="./assets/images/icon-calendar.svg"
+                        alt="">
+
                     Calendar
+
                 </a>
 
-                <a href="#" aria-label="Reminders">
-                    <img src="./assets/images/icon-reminders.svg" alt="">
+                <a href="#" aria-label="reminders">
+
+                    <img
+                        src="./assets/images/icon-reminders.svg"
+                        alt="">
+
                     Reminders
+
                 </a>
 
-                <a href="#" aria-label="Planning">
-                    <img src="./assets/images/icon-planning.svg" alt="">
+                <a href="#" aria-label="planning">
+
+                    <img
+                        src="./assets/images/icon-planning.svg"
+                        alt="">
+
                     Planning
+
                 </a>
 
             </div>
@@ -216,17 +283,28 @@
         <li class="mobile-dropdown">
 
             <button class="mobile-dropbtn">
+
                 Company
-                <img src="./assets/images/icon-arrow-down.svg" alt="arrow">
+
+                <img
+                    src="./assets/images/icon-arrow-down.svg"
+                    alt="arrow">
+
             </button>
 
             <div class="mobile-dropdown-content">
 
-                <a href="#" aria-label="History">History</a>
+                <a href="#" aria-label="history">
+                    History
+                </a>
 
-                <a href="#" aria-label="Our Team">Our Team</a>
+                <a href="#" aria-label="our-team">
+                    Our Team
+                </a>
 
-                <a href="#" aria-label="Blog">Blog</a>
+                <a href="#" aria-label="blog">
+                    Blog
+                </a>
 
             </div>
 
@@ -256,6 +334,8 @@
 
 </div>
 
+<!-- Overlay -->
+
 <div class="overlay"></div>
 
 <!-- ==========================
@@ -263,8 +343,14 @@
 ========================== -->
 
 <footer class="attribution">
+
     Challenge by
-    <a href="https://crio.do" target="_blank">Crio.Do</a>.
+    <a
+        href="https://crio.do"
+        target="_blank">
+        Crio.Do
+    </a>.
+
 </footer>
 
 <script src="script.js"></script>

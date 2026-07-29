@@ -78,6 +78,7 @@ header{
     color:hsl(0,0%,41%);
     font-size:15px;
     font-weight:500;
+    transition:0.3s;
 }
 
 .nav-link>a:hover,
@@ -117,7 +118,6 @@ header{
     align-items:center;
     gap:12px;
     font-size:14px;
-    color:hsl(0,0%,41%);
 }
 
 .dropdown-link a:hover{
@@ -125,7 +125,7 @@ header{
 }
 
 /* ==========================
-   LOGIN / REGISTER
+   LOGIN
 ========================== */
 
 .registration{
@@ -141,10 +141,11 @@ header{
 
 .register-btn{
     border:2px solid hsl(0,0%,41%);
-    padding:12px 22px;
     border-radius:14px;
+    padding:12px 22px;
     color:hsl(0,0%,41%);
     font-size:15px;
+    transition:0.3s;
 }
 
 .register-btn:hover{
@@ -176,14 +177,10 @@ header{
     padding:90px 25px;
     transition:right .3s ease;
     z-index:100;
-    opacity:0;
-    visibility:hidden;
 }
 
 .mobile-ul.active{
     right:0;
-    opacity:1;
-    visibility:visible;
 }
 
 .mobile-dropdown{
@@ -217,18 +214,26 @@ header{
     margin-top:40px;
 }
 
+/* ==========================
+   OVERLAY
+========================== */
+
 .overlay{
     position:fixed;
     inset:0;
     background:rgba(0,0,0,.5);
-    display:none;
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+    transition:opacity .3s ease;
     z-index:90;
 }
 
 .overlay.active{
-    display:block;
+    opacity:1;
+    visibility:visible;
+    pointer-events:auto;
 }
-
 /* ==========================
    MAIN SECTION
 ========================== */
@@ -256,7 +261,7 @@ header{
 }
 
 .text-content p{
-    max-width:450px;
+    max-width:460px;
     color:hsl(0,0%,41%);
     font-size:18px;
     line-height:1.7;
@@ -265,10 +270,10 @@ header{
 
 .learn-btn{
     background:hsl(0,0%,8%);
-    color:white;
-    padding:16px 30px;
+    color:#fff;
     border:2px solid hsl(0,0%,8%);
     border-radius:14px;
+    padding:16px 30px;
     font-size:16px;
     font-weight:700;
     margin-bottom:90px;
@@ -276,7 +281,7 @@ header{
 }
 
 .learn-btn:hover{
-    background:white;
+    background:#fff;
     color:hsl(0,0%,8%);
 }
 
@@ -292,8 +297,8 @@ header{
 
 .clients{
     display:flex;
-    justify-content:space-between;
     align-items:center;
+    justify-content:space-between;
     gap:30px;
     flex-wrap:wrap;
 }
@@ -352,8 +357,8 @@ header{
     .container{
         flex-direction:column-reverse;
         text-align:center;
-        padding:0;
         gap:40px;
+        padding:0;
         margin-top:20px;
     }
 
@@ -406,7 +411,18 @@ header{
         color:hsl(0,0%,41%);
     }
 
+    .mobile-ul a:hover{
+        color:hsl(0,0%,8%);
+    }
+
+    .mobile-registration .login-btn{
+        color:hsl(0,0%,41%);
+    }
+
     .mobile-registration .register-btn{
         width:100%;
+        border:2px solid hsl(0,0%,41%);
+        border-radius:14px;
+        padding:12px;
     }
 }
