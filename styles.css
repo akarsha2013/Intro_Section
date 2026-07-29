@@ -15,8 +15,8 @@ body{
 }
 
 img{
-    max-width:100%;
     display:block;
+    max-width:100%;
 }
 
 ul{
@@ -29,8 +29,8 @@ a{
 }
 
 button{
-    background:none;
     border:none;
+    background:none;
     cursor:pointer;
     font-family:inherit;
 }
@@ -72,15 +72,19 @@ header{
 
 .nav-link>a,
 .dropbtn{
-    color:hsl(0,0%,41%);
-    font-size:15px;
     display:flex;
     align-items:center;
     gap:8px;
+    color:hsl(0,0%,41%);
+    font-size:15px;
 }
 
 .nav-link>a:hover,
 .dropbtn:hover{
+    color:black;
+}
+
+.link-open>.dropbtn{
     color:black;
 }
 
@@ -92,12 +96,12 @@ header{
     position:absolute;
     top:45px;
     left:0;
-    background:#fff;
-    border-radius:12px;
-    padding:20px;
+    background:white;
     min-width:170px;
+    padding:20px;
+    border-radius:12px;
     display:none;
-    box-shadow:0 10px 30px rgba(0,0,0,.12);
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
 }
 
 .dropdown-list.show{
@@ -106,15 +110,14 @@ header{
     gap:15px;
 }
 
-.dropdown-list a{
+.dropdown-link a{
     display:flex;
     align-items:center;
     gap:12px;
-    color:hsl(0,0%,41%);
     font-size:14px;
 }
 
-.dropdown-list a:hover{
+.dropdown-link a:hover{
     color:black;
 }
 
@@ -130,23 +133,21 @@ header{
 
 .login-btn{
     color:hsl(0,0%,41%);
-    font-size:15px;
 }
 
 .register-btn{
     border:2px solid hsl(0,0%,41%);
     padding:12px 22px;
     border-radius:14px;
-    color:hsl(0,0%,41%);
 }
 
 .register-btn:hover{
-    color:black;
     border-color:black;
+    color:black;
 }
 
 /* ==========================
-   MOBILE ICONS
+   MOBILE MENU
 ========================== */
 
 .open-menu,
@@ -159,24 +160,24 @@ header{
     display:none;
 }
 
-/* ==========================
-   MOBILE MENU
-========================== */
-
 .mobile-ul{
     position:fixed;
     top:0;
     right:-100%;
     width:260px;
     height:100vh;
-    background:#fff;
+    background:white;
     padding:90px 25px;
-    transition:.3s;
+    transition:right .3s ease;
     z-index:100;
+    opacity:0;
+    visibility:hidden;
 }
 
 .mobile-ul.active{
     right:0;
+    opacity:1;
+    visibility:visible;
 }
 
 .mobile-dropdown{
@@ -187,13 +188,12 @@ header{
     display:flex;
     align-items:center;
     gap:8px;
-    color:hsl(0,0%,41%);
 }
 
 .mobile-dropdown-content{
     display:none;
-    padding-left:20px;
     margin-top:15px;
+    margin-left:20px;
 }
 
 .mobile-dropdown-content.show{
@@ -209,10 +209,6 @@ header{
     margin-top:40px;
 }
 
-.mobile-registration .register-btn{
-    width:100%;
-}
-
 .overlay{
     position:fixed;
     inset:0;
@@ -223,8 +219,6 @@ header{
 .overlay.active{
     display:block;
 }
-
-
 
 /* ==========================
    MAIN SECTION
@@ -246,25 +240,26 @@ header{
 
 .text-content h1{
     font-size:72px;
-    line-height:1;
-    margin-bottom:50px;
     font-weight:700;
+    line-height:1;
+    max-width:520px;
+    margin-bottom:45px;
 }
 
 .text-content p{
-    max-width:430px;
+    max-width:450px;
     color:hsl(0,0%,41%);
+    font-size:18px;
     line-height:1.7;
     margin-bottom:45px;
-    font-size:18px;
 }
 
 .learn-btn{
     background:black;
     color:white;
     padding:16px 30px;
-    border-radius:14px;
     border:2px solid black;
+    border-radius:14px;
     font-size:16px;
     margin-bottom:90px;
 }
@@ -286,8 +281,8 @@ header{
 
 .clients{
     display:flex;
-    align-items:center;
     justify-content:space-between;
+    align-items:center;
     gap:30px;
     flex-wrap:wrap;
 }
@@ -298,8 +293,8 @@ header{
 
 .attribution{
     text-align:center;
-    font-size:13px;
     margin:40px 0;
+    font-size:13px;
     color:hsl(0,0%,41%);
 }
 
@@ -317,95 +312,80 @@ header{
 
 @media (max-width:768px){
 
-header{
-    padding:20px;
-}
+    header{
+        padding:20px;
+    }
 
-.start ul,
-.registration{
-    display:none;
-}
+    .start ul,
+    .registration{
+        display:none;
+    }
 
-.open-menu{
-    display:block;
-}
+    .open-menu{
+        display:block;
+    }
 
-.close-menu.active{
-    display:block;
-    position:fixed;
-    top:25px;
-    right:25px;
-    z-index:150;
-}
+    .close-menu.active{
+        display:block;
+        position:fixed;
+        top:25px;
+        right:25px;
+        z-index:200;
+    }
 
-.container{
-    flex-direction:column-reverse;
-    text-align:center;
-    gap:40px;
-    padding:0;
-    margin-top:20px;
-}
+    .container{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:0;
+        gap:40px;
+        margin-top:20px;
+    }
 
-.right-part{
-    width:100%;
-}
+    .left-part{
+        padding:0 20px;
+    }
 
-.right-part picture img{
-    width:100%;
-    max-width:100%;
-}
+    .text-content h1{
+        font-size:36px;
+        margin-bottom:20px;
+        max-width:100%;
+    }
 
-.left-part{
-    padding:0 20px;
-}
+    .text-content p{
+        max-width:100%;
+        font-size:16px;
+        margin-bottom:30px;
+    }
 
-.text-content h1{
-    font-size:36px;
-    margin-bottom:20px;
-}
+    .learn-btn{
+        margin-bottom:50px;
+    }
 
-.text-content p{
-    max-width:100%;
-    font-size:16px;
-    margin-bottom:30px;
-}
+    .right-part{
+        width:100%;
+    }
 
-.learn-btn{
-    margin-bottom:50px;
-}
+    .right-part picture img{
+        width:100%;
+        max-width:100%;
+    }
 
-.clients{
-    justify-content:center;
-    gap:20px;
-}
+    .clients{
+        justify-content:center;
+        gap:20px;
+    }
 
-.clients img{
-    width:70px;
-}
+    .clients img{
+        width:70px;
+    }
 
-.mobile-ul ul{
-    display:flex;
-    flex-direction:column;
-    gap:20px;
-}
+    .mobile-ul ul{
+        display:flex;
+        flex-direction:column;
+        gap:20px;
+    }
 
-.mobile-ul a{
-    color:hsl(0,0%,41%);
+    .mobile-registration .register-btn{
+        width:100%;
+    }
 }
-
-.mobile-ul a:hover{
-    color:black;
-}
-
-.mobile-registration .login-btn{
-    color:hsl(0,0%,41%);
-}
-
-.mobile-registration .register-btn{
-    border:2px solid hsl(0,0%,41%);
-    padding:12px;
-    border-radius:14px;
-}
-
-}
-

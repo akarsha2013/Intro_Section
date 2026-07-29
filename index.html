@@ -2,22 +2,19 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+    <title>Intro Section with Dropdown Navigation</title>
 
-  <link rel="icon" type="image/png" sizes="32x32"
-    href="./assets/images/favicon-32x32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap"
+        rel="stylesheet">
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap"
-    rel="stylesheet">
-
-  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
@@ -44,24 +41,24 @@
                             alt="arrow">
                     </button>
 
-                    <div class="dropdown-content dropdown-list">
+                    <div class="dropdown-list dropdown-link">
 
-                        <a href="#" aria-label="todo-list">
+                        <a href="#">
                             <img src="./assets/images/icon-todo.svg" alt="">
                             Todo List
                         </a>
 
-                        <a href="#" aria-label="calendar">
+                        <a href="#">
                             <img src="./assets/images/icon-calendar.svg" alt="">
                             Calendar
                         </a>
 
-                        <a href="#" aria-label="reminders">
+                        <a href="#">
                             <img src="./assets/images/icon-reminders.svg" alt="">
                             Reminders
                         </a>
 
-                        <a href="#" aria-label="planning">
+                        <a href="#">
                             <img src="./assets/images/icon-planning.svg" alt="">
                             Planning
                         </a>
@@ -79,7 +76,7 @@
                             alt="arrow">
                     </button>
 
-                    <div class="dropdown-content dropdown-list">
+                    <div class="dropdown-list dropdown-link">
 
                         <a href="#">History</a>
                         <a href="#">Our Team</a>
@@ -101,11 +98,9 @@
 
         </div>
 
-        <div class="end registration">
+        <div class="registration">
 
-            <button class="login-btn">
-                Login
-            </button>
+            <button class="login-btn">Login</button>
 
             <button class="register-btn">
                 Register
@@ -133,10 +128,7 @@
 
         <div class="left-part text-content">
 
-            <h1>
-                Make <br>
-                remote work
-            </h1>
+            <h1>Make remote work</h1>
 
             <p>
                 Get your team in sync, no matter your location.
@@ -188,112 +180,103 @@
 
     </section>
 
-            <!-- Mobile Navigation -->
+</main>
 
-        <div class="mobile-ul">
+<!-- ==========================
+     MOBILE MENU
+========================== -->
 
-            <ul>
+<div class="mobile-ul">
 
-                <li class="mobile-dropdown">
+    <ul>
 
-                    <button class="mobile-dropbtn">
-                        Features
-                        <img
-                            src="./assets/images/icon-arrow-down.svg"
-                            alt="arrow">
-                    </button>
+        <li class="mobile-dropdown">
 
-                    <div class="mobile-dropdown-content">
+            <button class="mobile-dropbtn">
+                Features
+                <img
+                    src="./assets/images/icon-arrow-down.svg"
+                    alt="arrow">
+            </button>
 
-                        <a href="#">
-                            <img src="./assets/images/icon-todo.svg" alt="">
-                            Todo List
-                        </a>
+            <div class="mobile-dropdown-content">
 
-                        <a href="#">
-                            <img src="./assets/images/icon-calendar.svg" alt="">
-                            Calendar
-                        </a>
+                <a href="#">
+                    <img src="./assets/images/icon-todo.svg" alt="">
+                    Todo List
+                </a>
 
-                        <a href="#">
-                            <img src="./assets/images/icon-reminders.svg" alt="">
-                            Reminders
-                        </a>
+                <a href="#">
+                    <img src="./assets/images/icon-calendar.svg" alt="">
+                    Calendar
+                </a>
 
-                        <a href="#">
-                            <img src="./assets/images/icon-planning.svg" alt="">
-                            Planning
-                        </a>
+                <a href="#">
+                    <img src="./assets/images/icon-reminders.svg" alt="">
+                    Reminders
+                </a>
 
-                    </div>
-
-                </li>
-
-                <li class="mobile-dropdown">
-
-                    <button class="mobile-dropbtn">
-                        Company
-                        <img
-                            src="./assets/images/icon-arrow-down.svg"
-                            alt="arrow">
-                    </button>
-
-                    <div class="mobile-dropdown-content">
-
-                        <a href="#">History</a>
-                        <a href="#">Our Team</a>
-                        <a href="#">Blog</a>
-
-                    </div>
-
-                </li>
-
-                <li>
-                    <a href="#">Careers</a>
-                </li>
-
-                <li>
-                    <a href="#">About</a>
-                </li>
-
-            </ul>
-
-            <div class="mobile-registration">
-
-                <button class="login-btn">
-                    Login
-                </button>
-
-                <button class="register-btn">
-                    Register
-                </button>
+                <a href="#">
+                    <img src="./assets/images/icon-planning.svg" alt="">
+                    Planning
+                </a>
 
             </div>
 
-        </div>
+        </li>
 
-        <div class="overlay"></div>
+        <li class="mobile-dropdown">
 
-    </section>
+            <button class="mobile-dropbtn">
+                Company
+                <img
+                    src="./assets/images/icon-arrow-down.svg"
+                    alt="arrow">
+            </button>
 
-</main>
+            <div class="mobile-dropdown-content">
+
+                <a href="#">History</a>
+                <a href="#">Our Team</a>
+                <a href="#">Blog</a>
+
+            </div>
+
+        </li>
+
+        <li>
+            <a href="#">Careers</a>
+        </li>
+
+        <li>
+            <a href="#">About</a>
+        </li>
+
+    </ul>
+
+    <div class="mobile-registration">
+
+        <button class="login-btn">
+            Login
+        </button>
+
+        <button class="register-btn">
+            Register
+        </button>
+
+    </div>
+
+</div>
+
+<div class="overlay"></div>
+
+<!-- ==========================
+     FOOTER
+========================== -->
 
 <footer class="attribution">
-
     Challenge by
-    <a
-        href="https://www.frontendmentor.io?ref=challenge"
-        target="_blank">
-        Frontend Mentor
-    </a>.
-
-    Coded by
-    <a
-        href="https://crio.do"
-        target="_blank">
-        Crio.Do
-    </a>
-
+    <a href="https://crio.do" target="_blank">Crio.Do</a>.
 </footer>
 
 <script src="script.js"></script>
