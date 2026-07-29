@@ -32,9 +32,17 @@ function closeNavigation() {
     openMenu.classList.remove("hidden");
 }
 
-openMenu.addEventListener("click", openNavigation);
-closeMenu.addEventListener("click", closeNavigation);
-overlay.addEventListener("click", closeNavigation);
+if (openMenu) {
+    openMenu.addEventListener("click", openNavigation);
+}
+
+if (closeMenu) {
+    closeMenu.addEventListener("click", closeNavigation);
+}
+
+if (overlay) {
+    overlay.addEventListener("click", closeNavigation);
+}
 
 // ==========================
 // DESKTOP DROPDOWNS
@@ -111,7 +119,7 @@ mobileButtons.forEach((button) => {
 });
 
 // ==========================
-// CLOSE DROPDOWN WHEN CLICKING OUTSIDE
+// CLICK OUTSIDE
 // ==========================
 
 document.addEventListener("click", function (e) {
@@ -141,7 +149,7 @@ document.addEventListener("click", function (e) {
 });
 
 // ==========================
-// ESC KEY SUPPORT
+// ESC KEY
 // ==========================
 
 document.addEventListener("keydown", function (e) {

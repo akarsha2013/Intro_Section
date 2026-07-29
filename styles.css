@@ -77,15 +77,16 @@ header{
     gap:8px;
     color:hsl(0,0%,41%);
     font-size:15px;
+    font-weight:500;
 }
 
 .nav-link>a:hover,
 .dropbtn:hover{
-    color:black;
+    color:hsl(0,0%,8%);
 }
 
 .link-open>.dropbtn{
-    color:black;
+    color:hsl(0,0%,8%);
 }
 
 /* ==========================
@@ -96,18 +97,19 @@ header{
     position:absolute;
     top:45px;
     left:0;
-    background:white;
+    background:#fff;
     min-width:170px;
     padding:20px;
     border-radius:12px;
     display:none;
+    flex-direction:column;
+    gap:15px;
     box-shadow:0 10px 30px rgba(0,0,0,.15);
+    z-index:100;
 }
 
 .dropdown-list.show{
     display:flex;
-    flex-direction:column;
-    gap:15px;
 }
 
 .dropdown-link a{
@@ -115,14 +117,15 @@ header{
     align-items:center;
     gap:12px;
     font-size:14px;
+    color:hsl(0,0%,41%);
 }
 
 .dropdown-link a:hover{
-    color:black;
+    color:hsl(0,0%,8%);
 }
 
 /* ==========================
-   LOGIN
+   LOGIN / REGISTER
 ========================== */
 
 .registration{
@@ -133,17 +136,20 @@ header{
 
 .login-btn{
     color:hsl(0,0%,41%);
+    font-size:15px;
 }
 
 .register-btn{
     border:2px solid hsl(0,0%,41%);
     padding:12px 22px;
     border-radius:14px;
+    color:hsl(0,0%,41%);
+    font-size:15px;
 }
 
 .register-btn:hover{
-    border-color:black;
-    color:black;
+    border-color:hsl(0,0%,8%);
+    color:hsl(0,0%,8%);
 }
 
 /* ==========================
@@ -157,7 +163,7 @@ header{
 }
 
 .hidden{
-    display:none;
+    display:none !important;
 }
 
 .mobile-ul{
@@ -166,7 +172,7 @@ header{
     right:-100%;
     width:260px;
     height:100vh;
-    background:white;
+    background:#fff;
     padding:90px 25px;
     transition:right .3s ease;
     z-index:100;
@@ -188,6 +194,8 @@ header{
     display:flex;
     align-items:center;
     gap:8px;
+    color:hsl(0,0%,41%);
+    font-size:15px;
 }
 
 .mobile-dropdown-content{
@@ -214,6 +222,7 @@ header{
     inset:0;
     background:rgba(0,0,0,.5);
     display:none;
+    z-index:90;
 }
 
 .overlay.active{
@@ -242,7 +251,7 @@ header{
     font-size:72px;
     font-weight:700;
     line-height:1;
-    max-width:520px;
+    max-width:540px;
     margin-bottom:45px;
 }
 
@@ -255,18 +264,20 @@ header{
 }
 
 .learn-btn{
-    background:black;
+    background:hsl(0,0%,8%);
     color:white;
     padding:16px 30px;
-    border:2px solid black;
+    border:2px solid hsl(0,0%,8%);
     border-radius:14px;
     font-size:16px;
+    font-weight:700;
     margin-bottom:90px;
+    transition:.3s;
 }
 
 .learn-btn:hover{
     background:white;
-    color:black;
+    color:hsl(0,0%,8%);
 }
 
 .right-part{
@@ -287,15 +298,20 @@ header{
     flex-wrap:wrap;
 }
 
+.clients img{
+    height:20px;
+    width:auto;
+}
+
 /* ==========================
    FOOTER
 ========================== */
 
 .attribution{
     text-align:center;
-    margin:40px 0;
     font-size:13px;
     color:hsl(0,0%,41%);
+    margin:40px 0;
 }
 
 .attribution a{
@@ -303,7 +319,7 @@ header{
 }
 
 .attribution a:hover{
-    color:black;
+    color:hsl(0,0%,8%);
 }
 
 /* ==========================
@@ -347,8 +363,8 @@ header{
 
     .text-content h1{
         font-size:36px;
-        margin-bottom:20px;
         max-width:100%;
+        margin-bottom:20px;
     }
 
     .text-content p{
@@ -376,13 +392,18 @@ header{
     }
 
     .clients img{
-        width:70px;
+        width:65px;
+        height:auto;
     }
 
     .mobile-ul ul{
         display:flex;
         flex-direction:column;
         gap:20px;
+    }
+
+    .mobile-ul a{
+        color:hsl(0,0%,41%);
     }
 
     .mobile-registration .register-btn{
